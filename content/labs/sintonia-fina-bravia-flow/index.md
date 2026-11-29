@@ -54,9 +54,9 @@ Buscando cómo quitarle protagonismo a Flow, encontré en GitHub un proyecto lla
 
 ChatGPT me sugirió revisar primero los paquetes instalados mediante ADB (Android Debug Bridge). Hacía muchísimo tiempo que no usaba esa herramienta y ya no recordaba los comandos.
 
-Habilité las Opciones para desarrolladores en Android TV, descargué las [herramientas oficiales de Google](https://developer.android.com/tools/releases/platform-tools) y me conecté al decodificador desde la computadora a través de la red local. ADB permite hacerlo por Wi-Fi, sin necesidad de un cable USB.
+Habilité las Opciones para desarrolladores en Android TV, descargué las [herramientas oficiales de Google](https://developer.android.com/tools/releases/platform-tools) y me conecté al decodificador desde la computadora por Wi-Fi, sin necesidad de un cable USB.
 
-Fui pasándole a ChatGPT ese listado hasta que identificó un componente de Sagemcom encargado de parte de la integración de Flow con Android TV.
+Fui pasándole a ChatGPT el listado de paquetes hasta que identificó un componente de Sagemcom encargado de parte de la integración de Flow con Android TV.
 
 Bastó con deshabilitarlo mediante el siguiente comando:
 
