@@ -10,7 +10,7 @@ Llegás a tu casa cansado, te preparás algo para cenar, prendés el televisor p
 
 Tengo un Sony BRAVIA KDL-40R485A, un televisor Full HD de 40 pulgadas del año 2013, conectado a un decodificador Flow Sound Box. Durante unos dos años ambos equipos convivieron sin problemas, hasta que en algún momento empezaron los reinicios.
 
-No sé si coincidió con alguna actualización del decodificador o qué cambió para que empezara a suceder. Encendía ambos equipos, aparecía el logo de Flow, cargaba la pantalla de inicio de Android TV y, de repente, la pantalla se ponía negra y volvía a aparecer el logo de Sony. Y así una y otra vez.
+Encendía ambos equipos, aparecía el logo de Flow, cargaba la pantalla de inicio de Android TV y, de repente, la pantalla se ponía negra y volvía a aparecer el logo de Sony. Y así una y otra vez. No sé si empezó con alguna actualización del decodificador o con algún otro cambio.
 
 Al principio sucedía cada tres o cuatro semanas y no le daba demasiada importancia. Desconectaba el cable HDMI, volvía a conectarlo y generalmente se solucionaba. Pero empezó a ocurrir cada vez con mayor frecuencia.
 
@@ -32,7 +32,7 @@ Ahora enciendo el televisor con el botón TV y el decodificador con el botón ST
 
 Como frutilla del postre, ChatGPT también me sugirió ajustar la salida de video del decodificador a las características del Sony. El Flow Sound Box soporta tecnologías de imagen que mi viejo televisor no admite, así que dejé la resolución en 1080p a 60 Hz y el rango dinámico en SDR.
 
-SDR (Standard Dynamic Range) significa rango dinámico estándar y hace referencia al rango de luminosidad que puede representar una imagen. Tecnologías más modernas, como HDR y Dolby Vision, permiten representar mayores diferencias de luminosidad entre las zonas claras y oscuras de una escena.
+SDR (Standard Dynamic Range) significa rango dinámico estándar y hace referencia al rango de luminosidad que puede representar una imagen. Tecnologías más modernas, como HDR y Dolby Vision, permiten mostrar mayores diferencias de luminosidad entre las zonas claras y oscuras de una escena.
 
 Al fijar la salida en SDR, evito que el decodificador seleccione automáticamente el rango dinámico y me aseguro de que entregue una señal compatible con mi televisor.
 
@@ -46,17 +46,17 @@ Tengo pensado dejar de usar los servicios de Telecom y quedarme únicamente con 
 
 El Flow Sound Box, también conocido como Deco Flow Surround, es un Sagemcom VSB3918 con un procesador de cuatro núcleos, 3 GB de RAM, 32 GB de almacenamiento y Android TV 11. Para el uso que le doy, sigue siendo un muy buen equipo.
 
-Además, tiene algo que no suelen traer otros TV Box: un sistema de sonido identificado como Audio by Bang & Olufsen, con tres parlantes, un subwoofer integrado y compatibilidad con Dolby Atmos. También permite escuchar música desde el teléfono por Bluetooth sin necesidad de encender el televisor.
+Además, tiene algo que no suelen traer otros TV Box: un sistema de sonido identificado como Audio by Bang & Olufsen, con tres parlantes y un subwoofer integrados, compatible con Dolby Atmos. También permite escuchar música desde el teléfono por Bluetooth sin necesidad de encender el televisor.
 
 ![Decodificador Flow Surround con Android TV y parlantes integrados](deco-flow-surround-con-android-tv-parlantes.png)
 
 Buscando cómo quitarle protagonismo a Flow, encontré en GitHub un proyecto llamado [CleanYourTV](https://github.com/gathin23/cleanyourtv), orientado a deshabilitar aplicaciones preinstaladas y reemplazar la pantalla de inicio en equipos con Android TV, y le consulté a ChatGPT si podía usarlo en mi decodificador.
 
-Así llegué a ADB (Android Debug Bridge), una herramienta que nunca había usado.
+ChatGPT me sugirió revisar primero los paquetes instalados mediante ADB (Android Debug Bridge). Hacía muchísimo tiempo que no usaba esa herramienta y ya no recordaba los comandos.
 
-Habilité las Opciones para desarrolladores en Android TV, descargué las [herramientas oficiales de Google](https://developer.android.com/tools/releases/platform-tools) y me conecté al decodificador desde la computadora a través de la red local.
+Habilité las Opciones para desarrolladores en Android TV, descargué las [herramientas oficiales de Google](https://developer.android.com/tools/releases/platform-tools) y me conecté al decodificador desde la computadora a través de la red local. ADB permite hacerlo por Wi-Fi, sin necesidad de un cable USB.
 
-Fui pasándole a ChatGPT el listado de paquetes instalados hasta que identificó un componente de Sagemcom encargado de parte de la integración de Flow con Android TV.
+Fui pasándole a ChatGPT ese listado hasta que identificó un componente de Sagemcom encargado de parte de la integración de Flow con Android TV.
 
 Bastó con deshabilitarlo mediante el siguiente comando:
 
@@ -64,7 +64,7 @@ Bastó con deshabilitarlo mediante el siguiente comando:
 adb shell pm disable-user --user 0 com.sagemcom.teco.partnerinterface
 ```
 
-Después del reinicio, el equipo arrancó directamente en la pantalla de inicio de Android TV, con Flow disponible entre las demás aplicaciones. No necesité reemplazar el launcher.
+Después de reiniciarlo, el equipo arrancó directamente en la pantalla de inicio de Android TV, con Flow disponible entre las demás aplicaciones. No necesité reemplazar el launcher.
 
 ![Pantalla de inicio de Android TV en el decodificador Flow](deco-flow-pantalla.png)
 
@@ -78,9 +78,9 @@ No encontré un firmware alternativo cuya compatibilidad estuviera comprobada, a
 
 ## Películas desde un pendrive
 
-Pensando en dar de baja algunos de los tantos $treaming$ que vengo pagando, quise poner un pendrive con películas en formato MKV.
+Pensando en dar de baja algunos de los tantos $treaming$ que vengo pagando, quise ver películas en MKV desde un pendrive.
 
-El decodificador detectaba el pendrive, mostraba un mensaje indicando que había un problema con el dispositivo y terminaba expulsándolo.
+El decodificador detectaba el pendrive, avisaba que había un problema con el dispositivo y terminaba expulsándolo.
 
 Después de probar distintos sistemas de archivos, comprobé que esta implementación de Android TV 11 no reconoce NTFS ni exFAT de forma nativa. FAT32 funciona, pero no admite archivos individuales de 4 GB o más, y muchas de mis películas superan ese tamaño.
 
@@ -94,9 +94,9 @@ Así pude reproducir las películas directamente desde el pendrive, sin converti
 
 Posiblemente habría resuelto todos estos problemas por mi cuenta. Hay manuales, documentación técnica, foros, tutoriales y videos sobre prácticamente todo lo que hice.
 
-Pero tendría que haber buscado cómo programar el control remoto de Flow, revisado las especificaciones de un televisor de 2013, investigado la compatibilidad de los sistemas de archivos del decodificador, aprendido a usar ADB y averiguado qué componentes de Android podía deshabilitar sin romper nada.
+Pero tendría que haber buscado cómo programar el control remoto de Flow, revisado las especificaciones de un televisor de 2013, investigado la compatibilidad de los sistemas de archivos del decodificador, repasado el uso de ADB y averiguado qué componentes de Android podía deshabilitar sin romper nada.
 
-¿Valía la pena invertir tanto tiempo en todo eso? Aprender a usar ADB seguramente me resulte útil con otros dispositivos Android, pero ¿cuántas veces voy a necesitar programar ese control remoto o investigar las particularidades de un televisor de 2013? No todo lo que uno necesita resolver justifica dedicarle horas de estudio.
+¿Valía la pena invertir tanto tiempo en todo eso? Lo que repasé de ADB seguramente me sirva con otros dispositivos Android, pero ¿cuántas veces voy a necesitar programar ese control remoto o investigar las particularidades de un televisor de 2013? No todo lo que uno necesita resolver justifica dedicarle horas de estudio.
 
 Además, difícilmente un tutorial sobre cómo programar el control remoto de Flow me habría sugerido revisar el rango dinámico de la salida HDMI del decodificador.
 
