@@ -8,6 +8,8 @@ featureAlt: "TV en Vivo en el televisor Sony BRAVIA, con el último acceso, favo
 
 Y seguimos toqueteando y repensando cosas con el [TV Box de Flow](../sintonia-fina-bravia-flow/). Flow lo uso más que nada como ruido de fondo y termino mirando *El mentalista* o cayendo en el canal de noticias que miente (funciona tanto para izquierdas como para derechas 😂). Así que Flow se va a ir de mis TV Box y de mi billetera.
 
+[Saltar la palabrería y descargar](#descarga)
+
 Pasé por las listas IPTV, pero son kilométricas y tienen canales que no me interesan para nada. Pensé en Kodi y terminé probando [HIOX TV](https://hiox.com.ar/tv/en-vivo/), una página que está muy buena para ver TV argentina, pero que no resulta cómoda de manejar desde el televisor.
 
 En el medio también probé hacerle un APK con [ATV Launcher APK Builder](https://atvlauncher.trekgonewild.de/) para facilitar el acceso, pero no sé qué esperaba. Seguía siendo la misma página, igual de incómoda con el control remoto. ¡Y así nació este otro Labs!
@@ -24,13 +26,15 @@ El reproductor muestra el logo de la emisora y los datos de lo que está sonando
 
 ![Reproductor integrado de radio con Play Radio FM de Marcos Juárez](tv-en-vivo-radio.png)
 
-Además, dejé un acceso directo a una de esas listas kilométricas, la de [iptv-org](https://github.com/iptv-org/iptv/blob/master/streams/ar.m3u), que se abre en VLC. Tampoco la iba a desperdiciar. “Es tan barato”, diría Homero. 😂
+Además, dejé un acceso directo a una de esas listas kilométricas, la de [iptv-org](https://github.com/iptv-org/iptv/blob/master/streams/ar.m3u), que se abre en VLC. Tampoco la iba a desperdiciar. “¡Pero es tan barato!”, diría Homero. 😂
 
 ![Sección de radios y acceso a la lista externa de iptv-org](tv-en-vivo-radios-lista-externa.png)
 
 Aunque la pensé para usarla en Android TV con el control remoto, también funciona en teléfonos Android con la pantalla táctil. YouTube tiene una aplicación distinta para cada tipo de dispositivo, así que la aplicación detecta en cuál está funcionando y abre la versión de YouTube que corresponde. El APK es el mismo.
 
 Aclaro que la selección de canales y radios responde a mis preferencias personales. Esta aplicación no está pensada para el público general, pero el [repositorio está en GitHub](https://github.com/pablomarchiori/tv-en-vivo).
+
+## Descarga
 
 El APK se puede descargar desde [GitHub Releases](https://github.com/pablomarchiori/tv-en-vivo/releases/latest), sin necesidad de una cuenta de GitHub. Para los canales de televisión hay que tener instalados YouTube y VLC.
 
