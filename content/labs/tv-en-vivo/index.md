@@ -32,12 +32,10 @@ Además, dejé un acceso directo a una de esas listas kilométricas, la de [iptv
 
 Aunque la pensé para usarla en Android TV con el control remoto, también funciona en teléfonos Android con la pantalla táctil. YouTube tiene una aplicación distinta para cada tipo de dispositivo, así que la aplicación detecta en cuál está funcionando y abre la versión de YouTube que corresponde. El APK es el mismo.
 
-Aclaro que la selección de canales y radios responde a mis preferencias personales. Esta aplicación no está pensada para el público general, pero el [repositorio está en GitHub](https://github.com/pablomarchiori/tv-en-vivo).
+Aclaro que la selección de canales y radios responde a mis preferencias personales. Esta aplicación no está pensada para el público general, pero el [repositorio está en GitHub](https://github.com/pablomarchiori/tv-en-vivo), si alguien quiere modificarla y armar su propia lista, ¡a darle átomos!
+
+<img src="a-darle-atomos.gif" alt="A darle átomos, del episodio del Hombre Radioactivo de Los Simpson" width="250">
 
 ## Descarga
 
 El APK se puede descargar desde [GitHub Releases](https://github.com/pablomarchiori/tv-en-vivo/releases/latest), sin necesidad de una cuenta de GitHub. Para los canales de televisión hay que tener instalados YouTube y VLC.
-
-Si alguien quiere modificarla y armar su propia lista, ¡a darle átomos!
-
-<img src="a-darle-atomos.gif" alt="A darle átomos, del episodio del Hombre Radioactivo de Los Simpson" width="250">
