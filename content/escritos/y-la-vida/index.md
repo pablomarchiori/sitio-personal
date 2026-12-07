@@ -2,9 +2,9 @@
 title: "¿Y la vida?"
 date: 2026-12-06T21:16:00-03:00
 draft: false
-description: "Preguntas sobre el paso del tiempo, los afectos, la memoria y la esperanza."
+description: "¿Es solo esto? ¿Es todo esto?"
 tags: ["escritos"]
-featureAlt: "Un hombre sentado bajo un árbol contempla el horizonte al atardecer, con un mate y un termo a su lado."
+featureAlt: "Un hombre sentado bajo un árbol contempla el horizonte, con un mate y un termo a su lado."
 ---
 
 ¿Dónde está? ¿Qué viene, qué va?  
@@ -19,14 +19,14 @@ Dejamos un recuerdo, ¿cuánto dura?
 ¿Los habré amado como merecían?  
 ¿Sabrán que los amo? ¿Sabrán que los amé?  
 ¿Sabrán los que me acompañan hoy que los amo?  
-¿Entenderán mis amigos de siempre lo agradecido que estoy porque siguen ahí?
-
-¿Qué esperar para mañana? ¿Llegará?  
-¿Será el pasado siempre mejor?
+¿Sabrán mis amigos de siempre cuánto agradezco que sigan ahí?
 
 ¿Miraremos para atrás con nostalgia cuando se termine el tiempo?  
-¿O con angustia, arrepentimiento?  
-¿Será mañana un día para despertar con esperanza?  
+¿O con angustia, con arrepentimiento?
+
+¿Qué esperar para mañana? ¿Llegará?  
+¿Será el pasado siempre mejor?  
+¿Será un día para despertar con esperanza?  
 ¿Con felicidad?  
 ¿La sabré reconocer? Hace tiempo no siento su sabor.
 
