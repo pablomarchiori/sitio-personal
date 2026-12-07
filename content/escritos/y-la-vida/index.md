@@ -17,7 +17,7 @@ irse.
 Dejamos un recuerdo, ¿cuánto dura?  
 ¿Cuánto duró el de mis padres, el de mis seres amados?  
 ¿Los habré amado como merecían?  
-¿Sabrán que los amé? ¿Sabrán que los amo?
+¿Sabrán que los amé? ¿Sabrán que los amo?  
 ¿Sabrán los que me acompañan hoy que los amo?  
 ¿Sabrán mis amigos de siempre cuánto agradezco que sigan ahí?
 
