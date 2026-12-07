@@ -26,10 +26,10 @@ Dejamos un recuerdo, ¿cuánto dura?
 
 ¿Qué esperar para mañana? ¿Llegará?  
 ¿Será el pasado siempre mejor?  
-¿Será un día para despertar con esperanza, con felicidad?  
+¿Vendrá un amanecer con esperanza, con felicidad?  
 ¿La sabré reconocer?  
-Creo recordar su sabor.
+Aún creo recordar su sabor.
 
 Preguntas que rumiar al despertar,  
-preguntas para las que no tengo respuesta,  
-preguntas para las que quizá sea mejor no tenerla.
+preguntas para las que no tengo respuesta  
+y para las que quizá sea mejor no tenerla.
