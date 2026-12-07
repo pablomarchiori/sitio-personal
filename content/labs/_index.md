@@ -6,7 +6,7 @@ draft: false
 <div class="labs-banner">
   <img src="/images/home/banner-nerd3.webp" alt="Banner animado nerd" width="350" height="88">
 </div>  
-Proyectos, experimentos y cacharreo con hardware y software. Cosas que se construyen y de las que quiero contar cómo se hicieron.
+Proyectos, experimentos y cacharreo con hardware y software.
  
 <nav class="labs-accesos" aria-label="Accesos de Labs">
   <a href="/panel/">Panel</a> ·
