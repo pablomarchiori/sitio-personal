@@ -26,9 +26,9 @@ Dejamos un recuerdo, ¿cuánto dura?
 
 ¿Qué esperar para mañana? ¿Llegará?  
 ¿Será el pasado siempre mejor?  
-¿Será un día para despertar con esperanza?  
-¿Con felicidad?  
-¿La sabré reconocer? Hace tiempo no siento su sabor.
+¿Será un día para despertar con esperanza, con felicidad?  
+¿La sabré reconocer?  
+Creo recordar su sabor.
 
 Preguntas que rumiar al despertar,  
 preguntas para las que no tengo respuesta,  
