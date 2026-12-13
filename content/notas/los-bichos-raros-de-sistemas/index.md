@@ -16,7 +16,7 @@ Quienes trabajamos en Sistemas pasamos buena parte del día saltando de un tema 
 
 ## Mensajería instantánea, pero no tanto
 
-Ojo, esto tampoco es exclusivo del ámbito laboral. Recuerdo una mañana en que un amigo me escribió a las 7:40 un “Hola, ¿cómo estás?”. A las 7:50, justo antes de arrancar el auto, le contesté “Bien, ¿vos qué tal?”. A las 8:15, cuando termine de acomodarme en la oficina, leí su siguiente mensaje: “¿Me pasás a buscar a las ocho?”. Sí, como habrán adivinado, se quedó a pata.
+Ojo, esto tampoco es exclusivo del ámbito laboral. Recuerdo una mañana en que un amigo me escribió a las 7:40 un “Hola, ¿cómo estás?”. A las 7:50, justo antes de arrancar el auto, le contesté “Bien, ¿vos qué tal?”. A las 8:15, cuando terminé de acomodarme en la oficina, leí su siguiente mensaje: “¿Me pasás a buscar a las ocho?”. Sí, como habrán adivinado, se quedó a pata.
 
 El “bicho raro” promedio, si quiere invitar a un amigo a tomar un café, le escribe directamente: “Hola, ¿cómo andás? Che, ¿estás al pedo? ¿Vamos a tomar un café?”. Todo en una línea.
 
@@ -44,7 +44,7 @@ Supongo que, como suele suceder, se espera que la minoría se adapte al *mainstr
 
 Las consultas informáticas suelen materializarse en los lugares y momentos más insólitos. No sé si surgen espontáneamente o si hay cierta deliberación en la búsqueda del momento menos oportuno. 🥲
 
-Estás almorzando y, justo en el momento en que te metés un bocado, alguien se acerca con un “Che, ¿vos sabés que no puedo hacer andar una planilla de Excel?”. O estás lavando la taza, cinco minutos después de tu horario de salida, y aparece alguien con un “¿Vos sabés que me da un error este programa?”. Después de ver tu cara de “¿Ahora, de veras?”, suelta un “Tranqui, no es para hoy, acordate para mañana”. Y así, inesperadamente, con el “acordate para mañana” uno se entera de que también cumple funciones de agenda de este “colaborador” de la empresa.
+Estás almorzando y, justo en el momento en que te metés un bocado, alguien se acerca con un “Che, ¿vos sabés que no puedo hacer andar una planilla de Excel?”. O estás lavando la taza, cinco minutos después de tu horario de salida, y aparece alguien con un “¿Vos sabés que me da un error este programa?”. Después de ver tu cara de “¿Ahora, de veras?”, suelta un “Tranqui, no es para hoy, acordate para mañana”. Y así, inesperadamente, con el “acordate para mañana”, te enterás de que para ese “colaborador” de la empresa también debés cumplir funciones de agenda personal.
 
 ![Un empleado de Sistemas lava su taza mientras un compañero le plantea una consulta; un garabato sobre su cabeza representa su frustración.](lavando-la-taza.jpg)
 
@@ -54,11 +54,11 @@ También me han hecho consultas a mitad de una sentadilla o en pleno empuje de u
 
 En cierta ocasión alguien entró a la oficina, me corrió el mouse, apoyó su notebook sobre el pad y me dijo: “No me acuerdo de la contraseña”.
 
-¿Cómo esperaba que adivinara de qué sistema era la contraseña? ¿Cómo esperaba que se la cambiara si me había sacado el mouse? ¡Evidentemente se dio cuenta de que podemos hacerlo con la mente! ¿Cómo lo supo? Inmediatamente se lo comuniqué al Consejo de Bichos Raros y decidieron enviarlo a la Zona Fantasma. Sabía demasiado.
+¿Cómo esperaba que adivinara de qué sistema era la contraseña? ¿Cómo esperaba que se la cambiara si me había sacado el mouse? ¡Evidentemente se dio cuenta de que podemos hacerlo con la mente! ¿Cómo lo supo? Inmediatamente se lo comuniqué al Consejo de Bichos Raros y decidieron enviarlo a la [Zona Fantasma](https://superman.fandom.com/es/wiki/Zona_Fantasma). Sabía demasiado.
 
 Tengo la impresión de que esa forma cuasiviolenta e invasiva de reclamar la atención del otro se viene acentuando con el tiempo, como un ansioso “mirame, mirame, mirame” de un infante que aún no aprendió a respetar los límites o el espacio personal del otro. Todavía me acuerdo y me caliento. (Ommm, ommm).
 
-Ahora que me relajé, se me viene a la mente, cual *déjà vu* corporativo, un gerente que solía acercarse con un “Te dejo un desafío, a vos que te gustan estas cosas”, normalmente cuando yo ya tenía la mano puesta en el picaporte para salir. Nunca me animé a preguntarle si pensaba que, cuando llegaba a casa, me enchufaba y cargaba su lote de preguntas en el *mainframe* para aprovechar la noche y al otro día tenerle su *job* listo y resuelto. Más que nada por temor a que me dijera que sí. 🤔
+Ahora que me relajé, se me viene a la mente, cual *déjà vu* corporativo, un gerente que solía acercarse con un “Te dejo un desafío, a vos que te gustan estas cosas”, normalmente cuando yo ya tenía la mano puesta en el picaporte para salir. Por temor a que me dijera que sí, nunca me animé a preguntarle si realmente pensaba que, al llegar a casa, me enchufaba y cargaba su lote de preguntas en el *mainframe cerebral* para procesarlas durante la noche y entregarle su *job* resuelto a la mañana siguiente. 🤔
 
 Me pregunto si estas cosas suceden también con otras profesiones. No se me ocurriría aprovechar que estoy tomando una cerveza con mi amigo abogado para hacerle una consulta legal. Aunque los abogados deben de tener sus propias anécdotas al respecto.
 
@@ -68,11 +68,9 @@ Me pregunto si estas cosas suceden también con otras profesiones. No se me ocur
 
 ## Todo lo que tenga Wi-Fi o pantalla (no excluyente)
 
-Si tiene Wi-Fi, pantalla, teclado o hace *beep*, el tipo este de Sistemas lo sabe configurar, seguro. Un televisor, una balanza con Bluetooth.
+Si tiene Wi-Fi, pantalla, teclado o hace *beep*, el tipo este de Sistemas lo sabe configurar, seguro. Un televisor, una balanza con Bluetooth o la [computadora de a bordo del Apolo 9](../../labs/navegando-apollo-con-el-mouse/).
 
-Allá por los años 2000 y algo, en una época en que la oficina de Sistemas era literalmente un pasillo (eran tiempos difíciles), era bastante habitual recibir comentarios de quienes pasaban por detrás de uno. Cierta vez pasó un gerente, vio mi salvapantallas de *Matrix*, ese de los símbolos verdes cayendo por la pantalla, y me dijo: “¡No sé cómo ustedes entienden eso!”.
-
-Me recomendaron 72 horas de reposo para recuperarme de la descompensación por un espasmo de hilaridad.
+Allá por los años 2000 y algo, en una época en que la oficina de Sistemas era literalmente un pasillo (eran tiempos difíciles), era bastante habitual recibir comentarios de quienes pasaban por detrás de uno. Cierta vez pasó un gerente, vio mi salvapantallas de *Matrix*, ese de los símbolos verdes cayendo por la pantalla, y me dijo: “¡No sé cómo ustedes entienden eso!”. Me recomendaron 72 horas de reposo para recuperarme de la descompensación por un espasmo de hilaridad.
 
 Una vez me consultaron por un timbre inalámbrico, uno de esos *doorbells* con Wi-Fi. Un aparatejo de esos que comprás en algún bazar de chucherías importadas, andá a saber para qué. Ante mi desconocimiento del aparato, la respuesta fue algo así como “Pero tiene Wi-Fi, ¿no es de ustedes?”. Por la cara de frustración que puso, intuyo que ahí me gané un enemigo. Todavía debe de pensar que no quise ayudarlo.
 
