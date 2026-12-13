@@ -1,136 +1,177 @@
 @echo off
-rem Oculta cada comando mientras se ejecuta; solo muestra los mensajes y resultados.
-rem Aisla las variables del script y evita problemas con el caracter ! en los textos.
 setlocal EnableExtensions DisableDelayedExpansion
-rem Cambia a la carpeta donde esta guardado publica.cmd, aunque lo ejecutes desde otra ubicacion.
 cd /d "%~dp0"
+if errorlevel 1 goto error
 
-rem Publicar cambios del sitio sin sobrescribir cambios remotos.
-rem Comprueba que esta carpeta pertenece a un repositorio Git.
-rem >nul 2>&1 oculta el resultado normal y los errores de esta comprobacion.
-git rev-parse --is-inside-work-tree >nul 2>&1
-rem Si la comprobacion anterior falla, salta al mensaje de repositorio no encontrado.
+rem OneDrive es la fuente de verdad. GitHub es el destino de publicacion.
+rem Nunca integrar contenido remoto en la copia local ni hacer push forzado.
+rem Evitar el mantenimiento automatico de Git dentro de OneDrive.
+set "GIT=git -c gc.auto=0 -c maintenance.auto=false"
+set "CHECKFILE=%TEMP%\mirada-nerd-publica-%RANDOM%-%RANDOM%.tmp"
+
+%GIT% rev-parse --is-inside-work-tree >nul 2>&1
 if errorlevel 1 goto no_repo
-
-rem Inicializa la variable que guardara el nombre de la rama activa.
 set "BRANCH="
-rem Obtiene la rama Git actual y guarda su nombre en BRANCH.
-rem Se ocultan los errores de consulta, para tratarlos con el control siguiente.
 for /f "delims=" %%B in ('git branch --show-current 2^>nul') do set "BRANCH=%%B"
-rem Solo permite publicar desde main. /i hace que la comparacion ignore mayusculas.
-if /i not "%BRANCH%"=="main" goto rama_incorrecta
+if not "%BRANCH%"=="main" goto rama_incorrecta
 
-rem Inserta una linea en blanco para separar mensajes en pantalla.
+rem No iniciar una publicacion si hay una operacion Git pendiente.
+for /f "delims=" %%P in ('git rev-parse --git-path MERGE_HEAD --git-path CHERRY_PICK_HEAD --git-path REVERT_HEAD --git-path rebase-merge/head-name --git-path rebase-apply/head-name --git-path sequencer/todo') do if exist "%%P" goto operacion_pendiente
+
 echo.
-rem Indica que comienza la revision de cambios locales.
 echo === Cambios locales ===
-rem Muestra los archivos nuevos, modificados o eliminados en formato resumido.
-git status --short
-rem Si el comando anterior fallo, corta el proceso para no continuar con errores.
+%GIT% status --short
 if errorlevel 1 goto error
-
-rem Prepara TODOS los cambios locales para incluirlos en el proximo commit.
-git add -A
-rem Si el comando anterior fallo, corta el proceso para no continuar con errores.
+echo Se incluiran TODOS los archivos nuevos, modificados y borrados.
+%GIT% add -A
 if errorlevel 1 goto error
-
-rem Comprueba si hay cambios preparados: 0=no hay cambios; 1=si hay; 2 o mas=error.
-git diff --cached --quiet
-rem Si la comprobacion de cambios devolvio un error, detiene la publicacion.
+%GIT% diff --cached --quiet
 if errorlevel 2 goto error
-rem Si hay cambios preparados, solicita un mensaje y crea un commit.
 if errorlevel 1 goto commit
-rem Informa que no hace falta otro commit; pueden existir commits previos por publicar.
 echo No hay cambios nuevos para un commit.
-rem Omite la creacion de commit y continua con la sincronizacion.
 goto sincronizar
 
-rem Se ejecuta solo cuando hay archivos preparados para crear un nuevo commit.
 :commit
-rem Limpia la variable que guardara el mensaje del nuevo commit.
 set "MSG="
-rem Solicita el texto que describira los cambios del commit.
 set /p "MSG=Mensaje del commit: "
-rem Impide crear un commit con el mensaje vacio.
 if not defined MSG goto mensaje_vacio
-rem Registra los cambios preparados en el historial Git local.
-rem Desactiva solo para este comando la limpieza automatica de Git; OneDrive puede bloquear archivos de .git.
-git -c gc.auto=0 -c maintenance.auto=false commit -m "%MSG%"
-rem Si el comando anterior fallo, corta el proceso para no continuar con errores.
-if errorlevel 1 goto error
+setlocal EnableDelayedExpansion
+%GIT% commit -m "!MSG!"
+if errorlevel 1 (
+    endlocal
+    goto error
+)
+endlocal
 
-rem Actualiza el historial local con GitHub antes de intentar el push.
 :sincronizar
-rem Inserta una linea en blanco para separar mensajes en pantalla.
-echo.
-rem Indica el inicio de la sincronizacion con la rama remota.
-echo === Sincronizando con GitHub ===
-rem Descarga los cambios de GitHub y coloca los commits locales encima.
-rem Evita el rechazo por "fetch first" y evita crear un commit de merge innecesario.
-rem Evita que Git intente compactar o borrar objetos mientras OneDrive los esta sincronizando.
-rem Esto no modifica la configuracion permanente del repositorio.
-git -c gc.auto=0 -c maintenance.auto=false pull --rebase origin main
-rem Si falla el rebase o aparece un conflicto, se detiene: NO intenta publicar.
-if errorlevel 1 goto conflicto
+call :comprobar_limpio
+if errorlevel 1 goto error
+rem Guardar el commit que representa exactamente la version local a publicar.
+set "LOCAL="
+for /f "delims=" %%H in ('git rev-parse HEAD') do set "LOCAL=%%H"
+if not defined LOCAL goto error
 
-rem Inserta una linea en blanco para separar mensajes en pantalla.
 echo.
-rem Indica que comenzara la publicacion de los commits locales.
-echo === Publicando en GitHub ===
-rem Envia los commits de main a GitHub; esto dispara el workflow del sitio.
-rem Evita mantenimiento automatico tambien durante el push.
-git -c gc.auto=0 -c maintenance.auto=false push origin main
-rem Si el comando anterior fallo, corta el proceso para no continuar con errores.
+echo === Consultando GitHub ===
+rem Fetch actualiza las referencias, pero no modifica los archivos del sitio.
+%GIT% fetch origin refs/heads/main:refs/remotes/origin/main
 if errorlevel 1 goto error
 
-rem Inserta una linea en blanco para separar mensajes en pantalla.
+rem Si GitHub ya es antecesor del commit local, basta un push normal.
+%GIT% merge-base --is-ancestor origin/main HEAD
+if errorlevel 2 goto error
+if not errorlevel 1 goto verificar
+
+rem GitHub tiene commits que no estan en la rama local.
 echo.
-rem Confirma que GitHub acepto el push; no comprueba el resultado de GitHub Actions.
-echo Publicacion finalizada correctamente.
-rem Mantiene abierta la ventana para poder leer el resultado antes de salir.
+echo === Commits remotos no incorporados ===
+%GIT% --no-pager log --oneline HEAD..origin/main
+if errorlevel 1 goto error
+%GIT% diff --quiet origin/main HEAD --
+if errorlevel 2 goto error
+if not errorlevel 1 goto contenido_igual
+
+echo.
+echo === Diferencias que se publicaran: GitHub a OneDrive ===
+%GIT% --no-pager diff --name-status origin/main HEAD --
+if errorlevel 1 goto error
+echo.
+echo ATENCION: GitHub tiene cambios que no estan en el historial local.
+echo OneDrive reemplazara el contenido remoto, incluso archivos remotos
+echo que no existan en la copia local. No se fusionara ningun archivo.
+echo Verifica que OneDrive este completamente sincronizado antes de seguir.
+choice /C SN /N /M "Publicar la version local completa (S/N)? "
+if errorlevel 2 goto cancelado
+if not errorlevel 1 goto cancelado
+goto integrar_historial
+
+:contenido_igual
+echo El contenido de GitHub y OneDrive ya coincide.
+rem Si solo faltan commits remotos con el mismo contenido, avanzar sin merge.
+%GIT% merge-base --is-ancestor HEAD origin/main
+if errorlevel 2 goto error
+if errorlevel 1 goto integrar_historial
+call :comprobar_limpio
+if errorlevel 1 goto error
+%GIT% merge --ff-only origin/main
+if errorlevel 1 goto error
+goto verificar
+
+:integrar_historial
+call :comprobar_limpio
+if errorlevel 1 goto error
+echo.
+echo === Incorporando el historial remoto sin cambiar el contenido local ===
+rem -s ours conserva TODO el arbol local; no es lo mismo que -X ours.
+rem Ambos historiales quedan registrados y el push puede ser normal.
+%GIT% merge -s ours --no-ff -m "Sincronizar historial de GitHub conservando OneDrive" origin/main
+if errorlevel 1 goto error
+
+:verificar
+rem Verificar que no se haya modificado el contenido versionado original.
+%GIT% diff --quiet "%LOCAL%" HEAD --
+if errorlevel 2 goto error
+if errorlevel 1 goto contenido_modificado
+call :comprobar_limpio
+if errorlevel 1 goto error
+
+echo.
+echo === Publicando en GitHub ===
+rem Si GitHub cambia otra vez despues del fetch, el push normal sera rechazado.
+%GIT% push origin main
+if errorlevel 1 goto error
+echo.
+echo GitHub acepto el push. El despliegue de GitHub Actions es independiente.
 pause
-rem Finaliza el script indicando exito (codigo 0).
 exit /b 0
 
-rem Trata los errores de git pull --rebase sin publicar cambios.
-:conflicto
-rem Inserta una linea en blanco para separar mensajes en pantalla.
+:comprobar_limpio
+rem Detectar tambien archivos nuevos que aparezcan mientras OneDrive sincroniza.
+%GIT% status --porcelain --untracked-files=normal > "%CHECKFILE%"
+if errorlevel 1 (
+    del /q "%CHECKFILE%" >nul 2>&1
+    exit /b 1
+)
+set "DIRTY="
+for %%F in ("%CHECKFILE%") do if not "%%~zF"=="0" set "DIRTY=1"
+del /q "%CHECKFILE%" >nul 2>&1
+if defined DIRTY (
+    echo ERROR: Aparecieron cambios locales durante la publicacion.
+    echo Espera a que OneDrive termine de sincronizar y revisa git status.
+    exit /b 1
+)
+exit /b 0
+
+:cancelado
 echo.
-rem Explica que la sincronizacion fallo y que puede haber conflictos pendientes.
-echo ERROR: No se pudo sincronizar automaticamente.
-rem Informa como continuar el rebase despues de resolver conflictos.
-echo Si hay conflictos, resolvelos y ejecuta: git rebase --continue
-rem Informa como cancelar el rebase y volver al estado anterior.
-echo Para cancelar la sincronizacion: git rebase --abort
-rem Aclara que no se publico nada por el conflicto.
-echo NO se hizo git push.
+echo Publicacion cancelada. Los commits locales se conservan.
+echo No se hizo git push.
+pause
+exit /b 1
+
+:contenido_modificado
+echo ERROR: El contenido versionado cambio durante la sincronizacion.
+echo No se publicara. Revisa git status y el historial.
 goto error
 
-rem Trata el caso en que el usuario deja vacio el mensaje del commit.
+:operacion_pendiente
+echo ERROR: Hay una operacion Git pendiente. Revisa git status.
+goto error
+
 :mensaje_vacio
-rem Explica por que no se creo el commit.
 echo ERROR: No ingresaste un mensaje para el commit.
 goto error
 
-rem Impide operar sobre una rama distinta de main.
 :rama_incorrecta
-rem Indica que no se permite publicar desde otra rama.
 echo ERROR: La rama activa es "%BRANCH%". Se esperaba "main".
 goto error
 
-rem Trata el caso en que la carpeta no tiene un repositorio Git.
 :no_repo
-rem Indica que no se encontro el repositorio esperado.
 echo ERROR: No se encontro un repositorio Git en esta carpeta.
 goto error
 
-rem Cierra el proceso mostrando que la publicacion no termino correctamente.
 :error
-rem Inserta una linea en blanco para separar mensajes en pantalla.
 echo.
-rem Mensaje final comun para los errores.
 echo Publicacion detenida. Revisa el error anterior.
-rem Mantiene abierta la ventana para poder leer el resultado antes de salir.
 pause
-rem Finaliza el script indicando error (codigo 1).
 exit /b 1

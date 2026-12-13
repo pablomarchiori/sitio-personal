@@ -77,3 +77,13 @@ No mover automáticamente recursos entre `content/` y `static/`. Antes de mover 
 - Si hay fechas futuras, incluirlas sólo en la compilación de prueba con `--buildFuture`, sin cambiar las fechas ni el comportamiento del despliegue.
 - Verificar que no cambió el contenido editorial fuera de las rutas autorizadas.
 - Reportar movimientos, copias, renombrados, referencias modificadas y límites de la verificación. No publicar ni hacer push salvo que el usuario lo pida.
+
+## Fuente de verdad y publicación por GitHub
+
+**OneDrive es la fuente de verdad; GitHub es el destino de publicación y registro histórico.** La copia de trabajo es `Site_Marchiori.ar/sitio-personal/`, accesible mediante SharePoint/OneDrive. GitHub Pages es el sitio desplegado.
+
+- Editar primero los archivos en OneDrive y verificar el contenido guardado. No introducir cambios editoriales o técnicos exclusivamente en GitHub.
+- Si el usuario pide publicar mediante el conector de GitHub, leer nuevamente los archivos vigentes de OneDrive y publicar exactamente ese contenido en las rutas autorizadas de `main`. No fusionar versiones de los archivos ni recuperar contenido remoto sobre OneDrive. Preservar los archivos no incluidos en el pedido. Verificar el commit y distinguirlo del despliegue efectivo.
+- Si el usuario publica desde su PC, `publica.cmd` incluye todos los archivos nuevos, modificados y borrados mediante `git add -A`. Consulta el historial remoto con `git fetch`; cuando corresponde, incorpora dicho historial con `git merge -s ours`, conservando el árbol local completo. Si el contenido remoto difiere, solicita confirmación antes de reemplazarlo. No utiliza `pull --rebase` ni `push --force`.
+- Antes de publicar desde la PC, verificar que OneDrive esté completamente sincronizado. El mantenimiento automático de Git se desactiva durante el script para reducir bloqueos de sus directorios internos. Si el push es rechazado o hay una operación Git pendiente, revisar el estado antes de continuar.
+- No hacer commit, push ni despliegue sin pedido explícito. La autorización para publicar un archivo no autoriza publicar otros archivos ni modificar el workflow.
