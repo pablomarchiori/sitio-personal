@@ -11,7 +11,8 @@ featureAlt: "Parodia de Giorgio Tsoukalos como coach en una reunión empresarial
 “Estoy entrenando con mi coach.”  
 “Contraté un coach financiero.”  
 “Estoy haciendo sesiones con un coach ontológico.”  
-“Necesito un coach para cambiar de trabajo.”
+“Necesito un coach para cambiar de trabajo.”  
+“Mi coach ufológico rifa un viaje a Alpha Centauri.”
 
 ## El desvío
 
@@ -36,7 +37,8 @@ Entrenador, preparador, instructor, profesor, asesor, orientador, mentor, consej
 “Entreno con un preparador físico.”  
 “Consulté a un asesor financiero.”  
 “Estoy tomando clases de canto.”  
-“Contraté a un adiestrador de perros.”
+“Contraté a un adiestrador de perros.”  
+“Mi asesor ovnilógico rifa un viaje a Alfa Centauri.”
 
 **Tipo:** anglicismo / generalización de sentido / prestigio lingüístico.
 

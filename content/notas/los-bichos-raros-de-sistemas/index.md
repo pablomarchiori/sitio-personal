@@ -16,7 +16,7 @@ Quienes trabajamos en Sistemas pasamos buena parte del día saltando de un tema 
 
 ## Mensajería instantánea, pero no tanto
 
-Ojo, esto tampoco es exclusivo del ámbito laboral. Recuerdo una mañana en que un amigo me escribió a las 7:40 un “Hola, ¿cómo estás?”. A las 7:50, justo antes de arrancar el auto, le contesté “Bien, ¿vos qué tal?”. A las 8:20, cuando llegué a la oficina, leí su siguiente mensaje: “¿Me pasás a buscar a las ocho?”. Sí, como habrán adivinado, se quedó a pata.
+Ojo, esto tampoco es exclusivo del ámbito laboral. Recuerdo una mañana en que un amigo me escribió a las 7:40 un “Hola, ¿cómo estás?”. A las 7:50, justo antes de arrancar el auto, le contesté “Bien, ¿vos qué tal?”. A las 8:15, cuando termine de acomodarme en la oficina, leí su siguiente mensaje: “¿Me pasás a buscar a las ocho?”. Sí, como habrán adivinado, se quedó a pata.
 
 El “bicho raro” promedio, si quiere invitar a un amigo a tomar un café, le escribe directamente: “Hola, ¿cómo andás? Che, ¿estás al pedo? ¿Vamos a tomar un café?”. Todo en una línea.
 
