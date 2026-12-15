@@ -58,7 +58,7 @@ En cierta ocasión alguien entró a la oficina, me corrió el mouse, apoyó su n
 
 Tengo la impresión de que esa forma cuasiviolenta e invasiva de reclamar la atención del otro se viene acentuando con el tiempo, como un ansioso “mirame, mirame, mirame” de un infante que aún no aprendió a respetar los límites o el espacio personal del otro. Todavía me acuerdo y me caliento. (Ommm, ommm).
 
-Ahora que me relajé, se me viene a la mente, cual *déjà vu* corporativo, un gerente que solía acercarse con un “Te dejo un desafío, a vos que te gustan estas cosas”, normalmente cuando yo ya tenía la mano puesta en el picaporte para salir. Por temor a que me dijera que sí, nunca me animé a preguntarle si realmente pensaba que, al llegar a casa, me enchufaba y cargaba su lote de preguntas en el *mainframe cerebral* para procesarlas durante la noche y entregarle su *job* resuelto a la mañana siguiente. 🤔
+Ahora que me relajé, se me viene a la mente, cual *déjà vu* corporativo, un gerente que solía acercarse con un “Te dejo un desafío, a vos que te gustan estas cosas”, normalmente cuando yo ya tenía la mano puesta en el picaporte para salir. Por temor a que me dijera que sí (😅), nunca me animé a preguntarle si realmente pensaba que, al llegar a casa, me enchufaba y cargaba su lote de preguntas en el *mainframe cerebral* para procesarlas durante la noche y entregarle su *job* resuelto a la mañana siguiente.
 
 Me pregunto si estas cosas suceden también con otras profesiones. No se me ocurriría aprovechar que estoy tomando una cerveza con mi amigo abogado para hacerle una consulta legal. Aunque los abogados deben de tener sus propias anécdotas al respecto.
 
