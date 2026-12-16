@@ -12,7 +12,7 @@ Pero cuando deposito esos bitcoins en una plataforma de intercambio de criptomon
 
 **Ya no puedo disponer de mis bitcoins directamente a través de la blockchain. Dependo del exchange.** Sí, del exchange. Algo no muy distinto de entregarle la plata a una de esas financieras que te dejan colgado del pincel en cada crisis argentina.
 
-¿Por qué confiar en un exchange si, llegado el momento de reclamar, podés encontrarte con que sus condiciones de uso prevén un arbitraje internacional en [Hong Kong](https://www.bitget.com/es-AR/support/articles/360014944032) o [Singapur](https://www.kucoin.com/legal/terms-of-use), incluso en otro idioma?
+¿Por qué confiar en un exchange si, llegado el momento de reclamar, podés encontrarte con que sus condiciones de uso prevén un arbitraje internacional? [Bitget](https://www.bitget.com/terms/legal/360014944032), por ejemplo, establece Hong Kong como sede del arbitraje y, encima, en inglés. [KuCoin](https://www.kucoin.com/legal/terms-of-use) remite al Centro Internacional de Arbitraje de Singapur.
 
 ## Una red pública y claves privadas
 
@@ -44,7 +44,7 @@ Si mañana quiero recuperar mis bitcoins, tengo que ingresar a Binance, identifi
 
 Yo ya no tengo las claves privadas que me permiten mover directamente esos bitcoins. Tampoco puedo recurrir a otra aplicación para acceder a ellos si Binance deja de funcionar.
 
-Las criptomonedas siguen en la red pública, pero ya no están bajo mi control, sino bajo el del exchange. En términos prácticos, las tiene el exchange. Yo tengo un saldo a mi nombre en la contabilidad de una empresa privada.
+En términos prácticos, las criptomonedas las tiene el exchange. Yo tengo un saldo a mi nombre.
 
 ## La seguridad de la red y la seguridad de la empresa
 
@@ -54,11 +54,7 @@ Ambas empresas informaron que cubrieron los fondos afectados. En el caso de Bina
 
 Otro caso fue el de FTX, que terminó en quiebra en noviembre de 2022 tras una administración fraudulenta de los fondos de sus clientes.
 
-Si un exchange quiebra, sufre un ataque informático, administra mal los fondos o decide suspender los retiros, puedo perder el acceso a mis criptomonedas, incluso definitivamente, sin que haya fallado la blockchain.
-
-El riesgo se parece bastante al que asumo cuando le entrego mis dólares a una financiera, una mutual o una cueva. Si desaparece, ¿a quién le reclamo? Quizá a Montoto 😅.
-
-Imaginate, además, lo que puede significar iniciar una acción legal contra una empresa extranjera, identificar qué sociedad es responsable de custodiar tus fondos, en qué jurisdicción corresponde reclamar y cuánto te puede costar intentar recuperar tus ahorros.
+Si un exchange quiebra, sufre un ataque informático, administra mal los fondos o decide suspender los retiros, puedo perder el acceso a mis criptomonedas, incluso definitivamente, sin que haya fallado la blockchain. Y si desaparece, ¿a quién le reclamo? Quizá a Montoto 😅.
 
 ## La desconfianza argentina
 
@@ -74,7 +70,7 @@ Y ni siquiera estamos hablando de bancos internacionales con décadas de trayect
 
 Si el motivo por el cual decidiste comprar criptomonedas era que no confiabas en los bancos, las financieras o las mutuales, pero terminaste entregándole tu dinero a un exchange, ¿qué ganaste?
 
-Quizá hayas conseguido sacar tus ahorros del sistema bancario argentino y reducir el impacto que puedan tener algunas decisiones de nuestro gobierno. Si eso era lo que buscabas, perfecto. Pero ahora dependés de una empresa extranjera y, si mañana desaparece, ¿tenés claro cómo vas a recuperar tu dinero?
+Quizá hayas conseguido sacar tus ahorros del sistema bancario argentino y reducir el impacto que puedan tener algunas decisiones de nuestro gobierno. Si eso era lo que buscabas, perfecto. Pero ahora dependés de una empresa extranjera.
 
 ## ¿Por qué invertir en criptomonedas?
 
@@ -145,14 +141,14 @@ Me parece interesante la tecnología que hay detrás de criptomonedas como Bitco
 
 Es intrigante esta necesidad de invertir en criptomonedas simplemente porque parece que hay que hacerlo, porque todo el mundo habla de ellas o alguien nos convenció de que estamos perdiendo una oportunidad. Sí, tiene un cierto gustito a FOMO (*Fear of Missing Out*), ese miedo a quedarse afuera.
 
-Hay algo en la forma en que se promocionan muchas criptomonedas que me recuerda a las estafas piramidales: comprar hoy, convencer a otros de que compren mañana y esperar que la llegada de nuevos compradores multiplique el valor de lo que tenemos. Y, por supuesto, que no seamos los últimos en comprar.
+Hay algo en la forma en que se promocionan muchas criptomonedas que me recuerda a las estafas piramidales: la expectativa de ganar plata depende de que sigan entrando compradores, y nadie quiere ser el último.
 
-¿Se acuerdan de la fiebre de los **NFT** (*Non-Fungible Tokens* o **tokens no fungibles**)? En marzo de 2021 alguien pagó 2,9 millones de dólares por un NFT asociado al primer tuit de Jack Dorsey, cofundador de Twitter. Un año después intentó venderlo por 48 millones de dólares. Al cierre de la subasta, [la mayor oferta que había recibido era de unos 280 dólares](https://news.bloomberglaw.com/crypto/dorseys-tweet-nft-fails-by-millions-in-resale-attempt-coindesk).
+¿Te acordás de la fiebre de los **NFT** (*Non-Fungible Tokens* o **tokens no fungibles**)? En marzo de 2021 alguien pagó 2,9 millones de dólares por un NFT asociado al primer tuit de Jack Dorsey, cofundador de Twitter. Un año después intentó venderlo por 48 millones de dólares. Al cierre de la subasta, [la mayor oferta que había recibido era de unos 280 dólares](https://news.bloomberglaw.com/crypto/dorseys-tweet-nft-fails-by-millions-in-resale-attempt-coindesk). Al día siguiente, el 14 de abril de 2022, [Reuters informó](https://www.investing.com/news/stock-market-news/bought-for-29-million-nft-of-jack-dorsey-tweet-finds-few-takers-2804151) que la oferta más alta había llegado a unos 6.800 dólares.
 
-El NFT seguía existiendo, la blockchain seguía funcionando y el tuit seguía siendo el mismo. Lo que faltaba era alguien dispuesto a pagar semejante disparate.
+El NFT seguía existiendo y el tuit seguía siendo el mismo. Lo que faltaba era alguien dispuesto a pagar semejante disparate.
 
 Un [estudio publicado en 2023 por el Banco de Pagos Internacionales](https://www.bis.org/publ/bisbull69.htm) analizó el comportamiento de los inversores durante el colapso de Terra/Luna y la quiebra de FTX. Mientras los grandes inversores vendían, los pequeños seguían comprando. El estudio también estimó, mediante una simulación de compras periódicas de Bitcoin, que la mayoría de los usuarios de esas aplicaciones habría perdido dinero entre 2015 y 2022.
 
 Cada uno es dueño de hacer con su dinero lo que quiera, pero ¿estás seguro de que estás haciendo lo que realmente querés?
 
-Si querés especular con el precio de una criptomoneda y conocés los riesgos, es tu decisión. Pero si tu intención es proteger tus ahorros y tener cierta estabilidad, yo me preguntaría si comprando criptomonedas y dejándolas en un exchange estás consiguiendo eso.
+Si tu intención es proteger tus ahorros y tener cierta estabilidad, yo me preguntaría si comprando criptomonedas y dejándolas en un exchange estás consiguiendo eso.
