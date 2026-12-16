@@ -44,7 +44,7 @@ Si mañana quiero recuperar mis bitcoins, tengo que ingresar a Binance, identifi
 
 Yo ya no tengo las claves privadas que me permiten mover directamente esos bitcoins. Tampoco puedo recurrir a otra aplicación para acceder a ellos si Binance deja de funcionar.
 
-Mis criptomonedas siguen en una red pública, pero mi acceso a ellas depende enteramente de una empresa privada.
+Las criptomonedas siguen en la red pública, pero ya no están bajo mi control, sino bajo el del exchange. En términos prácticos, las tiene el exchange. Yo tengo un saldo a mi nombre en la contabilidad de una empresa privada.
 
 ## La seguridad de la red y la seguridad de la empresa
 

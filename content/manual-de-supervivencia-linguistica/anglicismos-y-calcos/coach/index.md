@@ -3,7 +3,7 @@ title: "Coach"
 date: 2026-12-13T11:24:00-03:00
 draft: false
 tags: ["lenguaje", "manual", "anglicismos"]
-featureAlt: "Parodia de Giorgio Tsoukalos como coach en una reunión empresarial, frente a una pantalla que anuncia Coach Alien."
+featureAlt: "Parodia de Giorgio Tsoukalos como coach en una reunión empresarial, frente a una pantalla que anuncia Coach Ufológico."
 ---
 
 ## Uso común
