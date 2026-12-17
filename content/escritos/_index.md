@@ -6,10 +6,6 @@ draft: false
 ---
 ![Ilustración en blanco y negro de un hombre que escribe en un cuaderno frente al mar](portada-seccion.png)
 
-Esta sección reúne textos breves escritos en distintos momentos.
+Esta sección empezó como una forma de recuperar algunos textos que había escrito entre 2011 y 2015, muchos de ellos bastante oscuros, de una época en la que escribir me servía para sacar afuera cosas que no encontraba cómo expresar de otra manera.
 
-No los publico como textos literarios cerrados. Son fragmentos de archivo personal, principalmente entre 2011 y 2015: escritos nacidos en momentos de agobio, vacío, deseo, pérdida, idealización y búsqueda de algún tipo de orden interno.
-
-Algunos tienen un tono oscuro porque pertenecen a una época en la que escribir funcionaba como una forma de sacar afuera algo que no encontraba otro lugar.
-
-También pueden aparecer acá textos nuevos. No necesariamente van a responder al mismo clima ni a la misma etapa, pero sí a la misma idea general: registrar por escrito aquello que, por algún motivo, necesitó tomar forma.
+Con el tiempo fui agregando escritos nuevos, nacidos de otras inquietudes y en circunstancias muy distintas.
