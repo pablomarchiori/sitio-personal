@@ -74,6 +74,17 @@ action = "search"
 icon = "search"
 
 [[menus.main]]
+identifier = "estadisticas"
+name = "Estadísticas"
+title = "Estadísticas"
+pageRef = "/estadisticas"
+weight = 70
+
+[menus.main.params]
+icon = "estadisticas"
+showName = false
+
+[[menus.main]]
 name = "Acerca de"
 pageRef = "/about"
 weight = 99

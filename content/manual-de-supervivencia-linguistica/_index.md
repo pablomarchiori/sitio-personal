@@ -46,5 +46,8 @@ Palabras que suenan más profesionales, pero no siempre dicen más.
 ### [Jerga digital y memética]({{< relref "/manual-de-supervivencia-linguistica/jerga-digital-y-memetica/" >}})
 Términos de redes, software, gaming o cultura online que se importan, se transforman o desplazan formas más claras del español.
 
+### [Lenguaje deportivo]({{< relref "/manual-de-supervivencia-linguistica/lenguaje-deportivo/" >}})
+Anglicismos, jerga técnica, regionalismos y usos curiosos del lenguaje en el deporte y el entrenamiento.
+
 ### [Otros desvíos]({{< relref "/manual-de-supervivencia-linguistica/otros-desvios/" >}})
 Corrimientos de sentido, vaguedades o simplificaciones que no encajan del todo en las categorías anteriores.

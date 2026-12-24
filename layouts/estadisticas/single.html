@@ -1,0 +1,86 @@
+{{ define "main" }}
+  {{ $sections := .Site.Params.mainSections }}
+  {{ $names := dict "notas" "Notas" "labs" "Labs" "escritos" "Escritos" "site-log" "Site Log" "manual-de-supervivencia-linguistica" "Lenguaje" }}
+  {{ $pages := where .Site.RegularPages "Section" "in" $sections }}
+  <article id="mn-stats" aria-labelledby="mn-stats-title">
+    <header>
+      <h1 id="mn-stats-title" class="mt-0 mb-6 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+    </header>
+    <div class="mn-stats-controls" id="mn-stats-controls" hidden>
+      <label>
+        <span>Ordenar por</span>
+        <select id="mn-stats-order">
+          <option value="views-desc">Más leídas</option>
+          <option value="views-asc">Menos leídas</option>
+          <option value="date-desc">Más recientes</option>
+          <option value="date-asc">Más antiguas</option>
+        </select>
+      </label>
+      <label>
+        <span>Sección</span>
+        <select id="mn-stats-section">
+          <option value="">Todas</option>
+          {{ range $sections }}
+            <option value="{{ . }}">{{ index $names . | default . }}</option>
+          {{ end }}
+        </select>
+      </label>
+    </div>
+    <p id="mn-stats-status" class="mn-stats-status" aria-live="polite">{{ len $pages }} publicaciones</p>
+    <noscript><p>Activá JavaScript para consultar y ordenar las lecturas.</p></noscript>
+    <table class="mn-stats-table">
+      <thead>
+        <tr>
+          <th scope="col" class="mn-stats-rank">#</th>
+          <th scope="col">Publicación</th>
+          <th scope="col" class="mn-stats-date">Fecha</th>
+          <th scope="col" class="mn-stats-views">Lecturas</th>
+        </tr>
+      </thead>
+      <tbody id="mn-stats-body">
+        {{ range $pages.ByDate.Reverse }}
+          <tr data-section="{{ .Section }}" data-date="{{ .Date.Unix }}">
+            <td class="mn-stats-rank" data-rank>—</td>
+            <td class="mn-stats-title">
+              <a href="{{ .RelPermalink }}" class="text-primary-600 dark:text-primary-400">{{ .Title | emojify }}</a>
+              <span class="mn-stats-category">{{ index $names .Section | default .Section }}</span>
+            </td>
+            <td class="mn-stats-date">
+              {{ if .Date.IsZero }}—{{ else }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02/01/2006" }}</time>{{ end }}
+            </td>
+            <td class="mn-stats-views" data-views>—</td>
+          </tr>
+        {{ end }}
+      </tbody>
+    </table>
+    <p id="mn-stats-empty" hidden>No hay publicaciones en esta sección.</p>
+  </article>
+  <style>
+    #mn-stats { width: 100%; }
+    #mn-stats [hidden] { display: none !important; }
+    .mn-stats-controls { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; margin-bottom: 1rem; }
+    .mn-stats-controls label { display: flex; flex-direction: column; gap: 0.25rem; min-width: 9rem; font-size: 0.875rem; }
+    .mn-stats-controls select { color: inherit; background: transparent; border: 1px solid rgba(128,128,128,.5); border-radius: .35rem; padding: .45rem .65rem; font: inherit; }
+    html.dark .mn-stats-controls select { color-scheme: dark; }
+    .mn-stats-status { opacity: .75; font-size: .875rem; margin: .8rem 0 1rem; min-height: 1.25em; }
+    .mn-stats-table { width: 100%; border-collapse: collapse; text-align: left; }
+    .mn-stats-table th, .mn-stats-table td { padding: .65rem .45rem; border-bottom: 1px solid rgba(128,128,128,.25); vertical-align: middle; }
+    .mn-stats-table th { font-size: .85rem; }
+    .mn-stats-rank, .mn-stats-date, .mn-stats-views { white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .mn-stats-rank { width: 1%; text-align: right; opacity: .75; }
+    .mn-stats-views { width: 1%; text-align: right; }
+    .mn-stats-date { width: 1%; font-size: .9rem; }
+    .mn-stats-title { overflow-wrap: anywhere; }
+    .mn-stats-title a { text-decoration: none; font-weight: 600; }
+    .mn-stats-title a:hover, .mn-stats-title a:focus-visible { text-decoration: underline; }
+    .mn-stats-category { display: block; font-size: .8rem; opacity: .75; margin-top: .15rem; }
+    @media (max-width: 480px) {
+      .mn-stats-controls label { flex: 1 1 8rem; min-width: 0; }
+      .mn-stats-table th, .mn-stats-table td { padding: .55rem .25rem; }
+      .mn-stats-table { font-size: .88rem; }
+      .mn-stats-date { font-size: .75rem; }
+      .mn-stats-rank { font-size: .75rem; }
+    }
+  </style>
+  <script src="{{ "js/estadisticas.js" | relURL }}" defer></script>
+{{ end }}

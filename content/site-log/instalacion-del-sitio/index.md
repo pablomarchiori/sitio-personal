@@ -1,6 +1,6 @@
 ---
 title: "Instalación del sitio personal con Hugo en Windows"
-date: 2026-09-07T16:55:00-03:00
+date: 2026-12-21T20:00:00-03:00
 draft: false
 description: "Primera nota del sitio: instalación de Hugo, Git, Congo y puesta en marcha local."
 tags: ["hugo", "windows", "github", "sitio-personal"]
@@ -9,6 +9,9 @@ featureAlt: "Computadora de escritorio antigua con monitor CRT y una mano insert
 ---
 
 *Texto original: 28/03/2026. Actualización: 23/11/2026 (revisión editorial y estructura).*
+
+**Actualización: 21/12/2026 - ranking de lecturas**  
+Agregué una página de estadísticas que permite ordenar las publicaciones por cantidad de lecturas o fecha y filtrarlas por sección. [Ver anexo](#anexo-ranking-de-lecturas).
 
 **Actualización: 04/10/2026 - estructura de artículos, imágenes y AGENTS.md**  
 Reorganicé las publicaciones en carpetas que reúnen cada texto y sus archivos, ordené el uso de `content` y `static`, y documenté las convenciones en `AGENTS.md`. La copia local del sitio también genera imágenes optimizadas para compartir enlaces. [Ver anexo](#anexo-estructura-de-artículos-imágenes-y-agentsmd).
@@ -240,3 +243,25 @@ Agregué `AGENTS.md` en la raíz del repositorio como guía para los asistentes 
 Ahí quedan la organización de artículos y recursos, el uso de `featured.png` y su variante social, la función de `_index.md` y los cuidados al migrar contenido. También pide revisar el estado de Git antes de editar, comprobar las imágenes y sus etiquetas en el HTML generado, y mantener las personalizaciones fuera de `themes/congo`. El envío de cambios a GitHub requiere que lo pida expresamente.
 
 Cuando vuelva sobre el sitio desde otra conversación o con otro asistente, esas decisiones estarán junto a los archivos sobre los que vamos a trabajar.
+
+---
+
+## Anexo: ranking de lecturas {#anexo-ranking-de-lecturas}
+
+El contador incorporado en septiembre ya guardaba las lecturas de cada publicación en Cloudflare D1. Le pedí a ChatGPT que aprovechara esos datos para armar una página de [estadísticas](/estadisticas/), accesible desde un pequeño gráfico de barras junto a la lupa del menú principal.
+
+Hugo genera el listado con los títulos, fechas y enlaces de las publicaciones de las secciones principales. JavaScript consulta los contadores y permite ordenar por lecturas o fecha, filtrar por sección y ver el total de lecturas acumuladas.
+
+Ampliamos el Worker `mirada-nerd-counter` para consultar hasta 50 rutas en una misma petición `GET`, sin registrar nuevas lecturas. Se mantienen la consulta individual y el `POST` del contador original sobre la misma tabla. No hubo que cambiar la base de datos ni cargar las publicaciones a mano.
+
+Probé la consulta agrupada directamente contra Cloudflare con la nota sobre Blogger y GitHub. La respuesta fue:
+
+```json
+{"counts":{"/site-log/quince-anos-despues-de-blogger-a-github/":16}}
+```
+
+La plantilla quedó en `layouts/estadisticas/single.html`, la lógica de los filtros y el ordenamiento en `static/js/estadisticas.js` y el código actualizado del Worker en `cloudflare/views/worker.js`. El acceso desde el menú está definido en `hugo.toml`.
+
+Al igual que con el contador individual, la página de estadísticas omite las consultas a Cloudflare cuando se ejecuta en `localhost`.
+
+Al 21/12/2026, el Worker ya respondía en producción y la página estaba incorporada a la copia de trabajo de Hugo, pendiente de publicar.
