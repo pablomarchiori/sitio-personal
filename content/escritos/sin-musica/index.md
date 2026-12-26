@@ -19,6 +19,6 @@ La cámara gira y hay un primer plano del protagonista desde el frente. Su cara 
 
 La cámara queda fija. El lugar parece una estación de servicio en medio de la nada. El protagonista baja de la motocicleta, toma el pico y se escucha el tic metálico contra la boca del tanque, el clic del surtidor. Durante un momento que parece no terminar solo se escucha el caer del combustible en el tanque. La cámara enfoca su rostro vacío mirando a la oscuridad. ¿Qué mira? ¿En qué piensa? ¿En lo que acaba de hacer? ¿Quiso hacerlo o solo siguió el guion? ¿Cómo decirle que él es el protagonista? 
 
-El fluir se calla, la tapa se cierra. Sube, se puede escuchar perfectamente el girar de la llave, el clac al pisar el pedal y, sin siquiera pestañear, acelera y toma nuevamente el camino. Está amaneciendo. Primer plano, otra vez su cara, igual que en toda la película, sin cambios. Se escucha el viento y el rugir del motor.
+El fluir se calla, la tapa se cierra. Sube, se puede escuchar perfectamente el girar de la llave, el clac al accionar el pedal y, sin siquiera pestañear, acelera y toma nuevamente el camino. Está amaneciendo. Primer plano, otra vez su cara, igual que en toda la película, sin cambios. Se escucha el viento y el rugir del motor.
 
 La escena funde a negro. En la sala alguien abre un envoltorio y rompe el silencio de los títulos de esta película sin música.
