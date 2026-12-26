@@ -10,7 +10,9 @@ En una clase de entrenamiento funcional podemos encontrarnos con una pizarra que
 
 “Hacé diez burpees”.
 
-El nombre proviene del fisiólogo estadounidense [Royal Huddleston Burpee](https://books.google.com/books/about/Seven_Quickly_Administered_Tests_of_Phys.html?id=GcmgAAAAMAAJ), que [desarrolló el ejercicio como prueba de aptitud física](https://www.crossfit.com/essentials/burpees-and-workouts) en la década de 1930. Durante la Segunda Guerra Mundial, el ejército estadounidense lo [incorporó a sus pruebas físicas](https://ufdcimages.uflib.ufl.edu/AA/00/06/26/89/00034/04-2014.pdf#page=10).
+El nombre proviene del fisiólogo estadounidense [Royal Huddleston Burpee](https://books.google.com/books/about/Seven_Quickly_Administered_Tests_of_Phys.html?id=GcmgAAAAMAAJ), que presentó en 1940 una tesis con pruebas rápidas de aptitud física, entre ellas el ejercicio que hoy lleva su nombre. Durante la Segunda Guerra Mundial, el ejército estadounidense lo [incorporó a sus pruebas físicas](https://ufdcimages.uflib.ufl.edu/AA/00/06/26/89/00034/04-2014.pdf#page=10).
+
+La burpee original tenía cuatro tiempos. Primero se agachaba y apoyaba las manos en el piso. Después llevaba las piernas hacia atrás hasta quedar en plancha. Luego volvía a juntar las piernas hacia las manos, en cuclillas, y se ponía de pie. No incluía flexión de brazos ni salto final. Las versiones actuales agregaron ambos.
 
 Las versiones modernas incorporaron movimientos adicionales y distintas formas de terminar cada repetición. Estos son algunos ejemplos de variantes y adaptaciones:
 
